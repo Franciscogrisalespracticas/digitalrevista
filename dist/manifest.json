@@ -1,0 +1,46 @@
+[
+  {
+    "path": "./public/images/rouge.webp",
+    "bytes": 65660
+  },
+  {
+    "path": "./public/images/studio.webp",
+    "bytes": 30920
+  },
+  {
+    "path": "./public/images/paris.webp",
+    "bytes": 66258
+  },
+  {
+    "path": "./public/images/lumiere.webp",
+    "bytes": 64424
+  },
+  {
+    "path": "./public/images/verre.webp",
+    "bytes": 43016
+  },
+  {
+    "path": "./public/images/bleu.webp",
+    "bytes": 59154
+  },
+  {
+    "path": "./public/images/rouge-ambient.webp",
+    "bytes": 12290
+  },
+  {
+    "path": "./public/images/lumiere-ambient.webp",
+    "bytes": 12652
+  },
+  {
+    "path": "./public/images/verre-ambient.webp",
+    "bytes": 10866
+  },
+  {
+    "path": "./public/images/studio-ambient.webp",
+    "bytes": 8722
+  },
+  {
+    "path": "./public/images/elena-cutout.webp",
+    "bytes": 119754
+  }
+]
